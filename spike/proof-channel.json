@@ -1,0 +1,46 @@
+{
+  "network": "testnet",
+  "token": "XLM SAC CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "steps": {
+    "uploadWasmTx": "e4fa3d260854ff160704f5f75d87b67d000d9be23561d005cb5668d136369cef",
+    "deployTx": "b5e8ca619bdf137b0f6acd2e7f8f8487f8cc392833ab92fbdb9c23583b51de0f",
+    "closeTx": "8ed199c3c5415e3f26b9bdaac2cedb16512b7d6d942379bc1c629340290656ad"
+  },
+  "buyer": "GCKCSRNFC4EYL52TICVMMLSH7V2X636WERFP33TRDABEZPBEJIGO4J56",
+  "expert": "GACPZFJHMO2YZCKH52K2U4AEMIRHHVCH4AWSFNIXNN3GK6SNHFCSQGH4",
+  "commitmentKey": "GDI3HU7IMDTFTWY2MP4SUB6PEW47SGMNKDAAM26UEFVRAKDRMXYPQQK3",
+  "balancesBefore": {
+    "buyer": "10000.0000000",
+    "expert": "10000.0000000"
+  },
+  "wasmHash": "aec4018844380c755946487a0b8d25b9665d17373f75a2e5731f1e0d8f7a3565",
+  "channelContract": "CDO2CGWIHVTBS5G54KYJGADKDOFHPZO7SMXSDZJGLUQNEBCLXZDGF72L",
+  "ticks": [
+    {
+      "minute": 1,
+      "cumulativeStroops": "8000000"
+    },
+    {
+      "minute": 2,
+      "cumulativeStroops": "16000000"
+    },
+    {
+      "minute": 3,
+      "cumulativeStroops": "24000000"
+    },
+    {
+      "minute": 4,
+      "cumulativeStroops": "32000000"
+    }
+  ],
+  "channelBalanceAfterClose": "0",
+  "balancesAfter": {
+    "buyer": "9996.7507614",
+    "expert": "10003.1953215"
+  },
+  "explorer": {
+    "channel": "https://stellar.expert/explorer/testnet/contract/CDO2CGWIHVTBS5G54KYJGADKDOFHPZO7SMXSDZJGLUQNEBCLXZDGF72L",
+    "deployTx": "https://stellar.expert/explorer/testnet/tx/b5e8ca619bdf137b0f6acd2e7f8f8487f8cc392833ab92fbdb9c23583b51de0f",
+    "closeTx": "https://stellar.expert/explorer/testnet/tx/8ed199c3c5415e3f26b9bdaac2cedb16512b7d6d942379bc1c629340290656ad"
+  }
+}

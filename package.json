@@ -1,0 +1,22 @@
+{
+  "name": "minutemint",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pay a human expert by the minute on Stellar. Deposit once, meter off chain, settle once.",
+  "scripts": {
+    "spike": "NODE_USE_ENV_PROXY=0 node spike/channel-spike.mjs",
+    "spike:charge": "NODE_USE_ENV_PROXY=0 node spike/charge-spike.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@stellar/mpp": "0.7.1",
+    "@stellar/stellar-sdk": "16.4.1",
+    "https-proxy-agent": "7.0.6",
+    "mppx": "0.6.31",
+    "undici": "7.16.0",
+    "viem": "2.51.0"
+  }
+}
