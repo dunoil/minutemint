@@ -59,3 +59,34 @@ Public addresses are in `demo-addresses.json`. Rerunning is idempotent.
   Stellar Testnet. Trustline must exist before receiving, and it already does.
 - Then run `npm run spike:usdc`. It refuses to run until the buyer holds at
   least the deposit amount, default 5 USDC, 4 ticks of 0.8 USDC.
+
+## USDC channel spike: deposit, meter, close, settle, refund
+
+Run it again with `npm run spike:usdc`. Each run writes
+`spike/proof-channel-usdc.json`.
+
+Proven run, 15 Dec 2026 about 13:56 WITA. The Circle faucet claim of
+20 USDC Stellar Testnet to the buyer, sent about 11:47 WITA, had landed
+by this check: Horizon showed buyer USDC 20.0000000 before the spike.
+
+- Token: USDC Stellar Asset Contract on testnet,
+  `CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA`, issuer
+  `GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5`.
+- Buyer: `GB26WXCJXBSBLZDSBD2SSOFMTPQTECAYTXZXY2T6NAP5VCHCLLGHDCJV`
+- Expert: `GDXH2TDPHTPJVN576K4NGSQVM7JLZM2R7CNAKLNL55KTFQJMLSRLPCGO`
+- Commitment key: `GCIIRI3C5S6BIRPF4THH7M4SRHTRVAWOVMZCEUP6GOONN44VISU2HZDC`
+- Channel WASM hash: `aec4018844380c755946487a0b8d25b9665d17373f75a2e5731f1e0d8f7a3565`
+- Upload WASM tx: `42750fb77bdf8b3afd921c915771c89753653b41402527cd94cd22970ea52031`
+- Deploy channel tx, with the 5 USDC capped deposit: `c09ac796f3ee8f6e16377b3cb7c86a236bfd49a483d2630db1ca693ea3fa276c`
+- Channel contract: `CBDE3ZG7K6QKHAS4BKH7N6QGZHHTSH7WPXCWN5FJWFZFXYSOYVB4DRFC`
+- Explorer: https://stellar.expert/explorer/testnet/contract/CBDE3ZG7K6QKHAS4BKH7N6QGZHHTSH7WPXCWN5FJWFZFXYSOYVB4DRFC
+- Meter: 4 minute ticks at 0.8 USDC each through the MPP session intent,
+  cumulative commitments 8,000,000 then 16,000,000 then 24,000,000 then
+  32,000,000 units, each verified by the expert server, no on-chain
+  transaction per tick.
+- Close tx: `0f7a76d6ba41c50bdc8021a6b9ed553d4482358428c65ceca0a0608919c19668`,
+  ledger 6258104, successful.
+- Explorer: https://stellar.expert/explorer/testnet/tx/0f7a76d6ba41c50bdc8021a6b9ed553d4482358428c65ceca0a0608919c19668
+- Result: channel balance 0 after close. Buyer USDC 20 to 16.8, meaning
+  minus 5 USDC deposit plus 1.8 USDC automatic refund. Expert USDC 0 to
+  3.2, the settled 4 minutes. Verified on Horizon testnet after close.

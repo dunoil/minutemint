@@ -1,0 +1,46 @@
+{
+  "network": "testnet",
+  "token": "USDC SAC CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+  "steps": {
+    "uploadWasmTx": "42750fb77bdf8b3afd921c915771c89753653b41402527cd94cd22970ea52031",
+    "deployTx": "c09ac796f3ee8f6e16377b3cb7c86a236bfd49a483d2630db1ca693ea3fa276c",
+    "closeTx": "0f7a76d6ba41c50bdc8021a6b9ed553d4482358428c65ceca0a0608919c19668"
+  },
+  "buyer": "GB26WXCJXBSBLZDSBD2SSOFMTPQTECAYTXZXY2T6NAP5VCHCLLGHDCJV",
+  "expert": "GDXH2TDPHTPJVN576K4NGSQVM7JLZM2R7CNAKLNL55KTFQJMLSRLPCGO",
+  "commitmentKey": "GCIIRI3C5S6BIRPF4THH7M4SRHTRVAWOVMZCEUP6GOONN44VISU2HZDC",
+  "balancesBefore": {
+    "buyerUsdc": "20.0000000",
+    "expertUsdc": "0.0000000"
+  },
+  "wasmHash": "aec4018844380c755946487a0b8d25b9665d17373f75a2e5731f1e0d8f7a3565",
+  "channelContract": "CBDE3ZG7K6QKHAS4BKH7N6QGZHHTSH7WPXCWN5FJWFZFXYSOYVB4DRFC",
+  "ticks": [
+    {
+      "minute": 1,
+      "cumulativeUnits": "8000000"
+    },
+    {
+      "minute": 2,
+      "cumulativeUnits": "16000000"
+    },
+    {
+      "minute": 3,
+      "cumulativeUnits": "24000000"
+    },
+    {
+      "minute": 4,
+      "cumulativeUnits": "32000000"
+    }
+  ],
+  "channelBalanceAfterClose": "0",
+  "balancesAfter": {
+    "buyerUsdc": "16.8000000",
+    "expertUsdc": "3.2000000"
+  },
+  "explorer": {
+    "channel": "https://stellar.expert/explorer/testnet/contract/CBDE3ZG7K6QKHAS4BKH7N6QGZHHTSH7WPXCWN5FJWFZFXYSOYVB4DRFC",
+    "deployTx": "https://stellar.expert/explorer/testnet/tx/c09ac796f3ee8f6e16377b3cb7c86a236bfd49a483d2630db1ca693ea3fa276c",
+    "closeTx": "https://stellar.expert/explorer/testnet/tx/0f7a76d6ba41c50bdc8021a6b9ed553d4482358428c65ceca0a0608919c19668"
+  }
+}
