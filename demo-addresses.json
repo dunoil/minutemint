@@ -1,0 +1,11 @@
+{
+  "network": "stellar:testnet",
+  "usdcIssuer": "GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5",
+  "usdcSac": "CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA",
+  "buyer": "GB26WXCJXBSBLZDSBD2SSOFMTPQTECAYTXZXY2T6NAP5VCHCLLGHDCJV",
+  "expert": "GDXH2TDPHTPJVN576K4NGSQVM7JLZM2R7CNAKLNL55KTFQJMLSRLPCGO",
+  "commitmentKey": "GCIIRI3C5S6BIRPF4THH7M4SRHTRVAWOVMZCEUP6GOONN44VISU2HZDC",
+  "faucet": "https://faucet.circle.com",
+  "faucetNetwork": "Stellar Testnet",
+  "note": "Claim testnet USDC for the buyer address. Trustlines are already in place."
+}

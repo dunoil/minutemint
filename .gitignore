@@ -5,3 +5,4 @@ node_modules/
 tools/one-way-channel/
 spike/.keys.json
 *.log
+.demo-keys.json

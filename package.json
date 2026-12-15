@@ -6,7 +6,9 @@
   "description": "Pay a human expert by the minute on Stellar. Deposit once, meter off chain, settle once.",
   "scripts": {
     "spike": "NODE_USE_ENV_PROXY=0 node spike/channel-spike.mjs",
-    "spike:charge": "NODE_USE_ENV_PROXY=0 node spike/charge-spike.mjs"
+    "spike:charge": "NODE_USE_ENV_PROXY=0 node spike/charge-spike.mjs",
+    "setup:demo": "NODE_USE_ENV_PROXY=0 node spike/setup-demo-accounts.mjs",
+    "spike:usdc": "NODE_USE_ENV_PROXY=0 node spike/channel-spike-usdc.mjs"
   },
   "engines": {
     "node": ">=22"

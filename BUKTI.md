@@ -40,3 +40,22 @@ Kill gate was 17 Dec 2026, 12:00 WITA: channel stable means continue, channel fa
 - Testnet runs protocol 30. `@stellar/stellar-sdk` 15.1.0, the peer version `@stellar/mpp` 0.7.1 asks for, cannot parse current testnet XDR. SDK 17.5.0 parses the network but breaks mpp internal ScVal parsing. SDK 16.4.1 works with both, so it is pinned with legacy peer resolution. See setup.sh.
 - The channel contract WASM is built from the official stellar-experimental/one-way-channel source with Rust and Stellar CLI, because no prebuilt WASM or testnet factory address is published. setup.sh does this.
 - Behind an egress proxy, the SDK axios client needs the fetch adapter and global fetch needs an env proxy agent that respects NO_PROXY. lib/proxy.mjs handles both and is a no-op without a proxy.
+
+## Persistent demo accounts for USDC
+
+Setup: `npm run setup:demo` creates buyer, expert, and commitment keys once
+in `.demo-keys.json` at the repo root (gitignored, never commit), funds buyer
+and expert with Friendbot, and adds the Circle testnet USDC trustline to both.
+Public addresses are in `demo-addresses.json`. Rerunning is idempotent.
+
+- USDC testnet issuer: `GBBD47IF6LWK7P7MDEVSCWR7DPUWV3NY3DTQEVFL4NAT4AQH3ZLLFLA5`
+  (Circle and Stellar docs). USDC SAC on testnet, derived with the SDK from
+  asset plus network passphrase: `CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA`.
+- Buyer: `GB26WXCJXBSBLZDSBD2SSOFMTPQTECAYTXZXY2T6NAP5VCHCLLGHDCJV`,
+  trustline tx `fa3dbe3ea57c8d4ac2378b5c12f5c5407f724867629c084c1766bf067621bc23`.
+- Expert: `GDXH2TDPHTPJVN576K4NGSQVM7JLZM2R7CNAKLNL55KTFQJMLSRLPCGO`,
+  trustline tx `757f04dd0d4c8f1d6258ed2f4fba9b4d4407364184eee8fca7f529756e78177a`.
+- Claim testnet USDC for the buyer at https://faucet.circle.com, network
+  Stellar Testnet. Trustline must exist before receiving, and it already does.
+- Then run `npm run spike:usdc`. It refuses to run until the buyer holds at
+  least the deposit amount, default 5 USDC, 4 ticks of 0.8 USDC.
